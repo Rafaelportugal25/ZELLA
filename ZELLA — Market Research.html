@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>ZELLA — Market Research</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="zella">ZELLA</h1>
+<p>Market Research</p>
+<h2 id="1-definição-do-mercado-market-mapping">1. Definição do mercado (Market Mapping)</h2>
+<p><strong>-Tamanho de mercado</strong>: O nosso App baseia-se principalmente numa rede social direcionada totalmente aos esportes e ao bem-estar(<em>wellness</em>). O macro-setor seria wellness, porém além disso o App faz parte do mercado de: <u>Aplicativos de Fitness Digital, Tecnologia Esportiva (</u><em><u>Sports Tech</u></em><u>), Redes Sociais de Nicho e Mídia e Publicidade Esportiva.</u> No Brasil, 40% da população adulta pratica esportes, atingindo de <u>65 a 70 milhões de pessoas e 150 milhões de pessoas</u> usam redes sociais ativamente.</p>
+<p><strong>-Movimentação financeira do mercado</strong>: Como dito previamente, o macro-setor do nosso App é de <em>wellness</em>(Bem-estar), sendo esse um dos mercados mais promissores, movimentando de 6,8 a 7,5 trilhões de dólares a.a globalmente, sendo o Brasil o setor líder na América Latina movimentando cerca de U$96 bilhões a.a ou R$650 bilhões a.a, conforme estimativas locais.</p>
+<p><strong>-Mercado em ascensão ou recessão</strong>: O mercado de <em>wellness</em>, no ano de 2024 movimentou cerca de U$6,8 trilhões, tendo projeções de chegar a U$9,8 trilhões em 2029. No Brasil o setor lidera a América Latina e ocupa a 11 ou 12 posição no ranking global. Entre 2023 e 2024 ele cresceu 7,9%, portanto é nítido que este mercado está em ascensão e tem um grande potencial de crescimento.</p>
+<p><strong>-Principais tendências</strong>: As principais tendências de <em>wellness</em> em 2026/2027 são: Socialização em torno do bem-estar, Longevidade, Impacto dos medicamentos GLP-1, Treino orientado por dados e IA e Bem-estar sensorial e de conforto(não-clínico).</p>
+<p><strong>-Mudanças tecnológicas</strong>: As principais mudanças tecnológicas com capacidade de impactar o mercado giram em torno de: Wearables e Health monitors, IA e personalização, Neuro Wellness e foco mental, Tecnologia clínica em casa, Saúde conectada e Suplementação sob medida.</p>
+<p><strong>-Oportunidades pouco exploradas</strong>: No mercado de wellness, especialmente no Brasil, há uma frente com baixa oferta especializada em função da demanda crescente. Dentre as ofertas pouco exploradas estão: Longevidade e cuidados preventivos, Saúde mental e Saúde cognitiva, Recovery estruturado, Personalização baseada em dados e biologia, Públicos pouco atendidos(idosos, ex-grávidas...) e Wellness acessível para classes mais baixas.</p>
+<h2 id="2-identificação-do-público-alvo-target-audience">2. Identificação do público-alvo (Target Audience)</h2>
+<p><strong>-Público-alvo principal</strong>: Atletas amadores de 15 a 39 anos, das classes A e B, que moram no Rio de Janeiro e em São Paulo, treinam cerca de 4 vezes por semana com relógio inteligente e usam ao menos quatro apps para registrar, mostrar e combinar seus treinos. O núcleo inicial são corredores de clube e atletas de performance (Hyrox e crossfit).</p>
+<table><thead><tr><th>Critério</th><th>Resultado da simulação (80 usuários)</th><th>Referência real do mercado</th></tr></thead><tbody><tr><td>Idade e localização</td><td>Idade média de 32 anos; 51% entre 25 e 34 e 30% entre 35 e 44. 52% no Rio e 48% em São Paulo, concentrados em bairros como Recreio, Tijuca, Pinheiros, Mooca e Itaim. 54% mulheres.</td><td>Inscritos em provas: idade média de 38 anos, 52,4% mulheres e 18,9% da geração Z (<a href="https://maquinadoesporte.com.br/?p=218468">Máquina do Esporte</a>).</td></tr><tr><td>Poder aquisitivo</td><td>51% classe B, 35% classe A e 14% classe C. Renda familiar mediana de R$ 14.100 por mês.</td><td>Corredores brasileiros: 49% classe B e 36% classe C (<a href="https://www.seudinheiro.com/2026/lifestyle/sua-primeira-maratona-como-se-preparar-para-completar-sua-primeira-prova-ainda-em-2026-edvl/">Seu Dinheiro</a>); a classe C subiu de 36% para 43% em um ano (<a href="https://mais.opovo.com.br/colunistas/ana-rute-ramires/2026/01/31/corrida-de-rua-participacao-da-classe-c-avancou-de-36-para-43.html">O Povo</a>).</td></tr><tr><td>Hábitos de consumo</td><td>Gasto mediano de R$ 980 por mês com esporte (academia, assessoria, box, inscrições e equipamento): R$ 2.270 na classe A, R$ 770 na B e R$ 330 na C. Mediana de 4 provas por ano. 85% pagariam uma assinatura, com valor mediano de R$ 35 por mês.</td><td>Inscrição média em provas de R$ 112 a R$ 143; 52% correm fora da cidade (<a href="https://maquinadoesporte.com.br/?p=218468">Máquina do Esporte</a>).</td></tr><tr><td>Comportamento digital</td><td>89% usam relógio ou pulseira (Garmin 26%, Apple Watch 16%, Samsung 15%). Todos usam Instagram e WhatsApp; 66% usam Strava, 48% Ticket Sports, 45% GymRats e 31% Nike Run Club. Média de 4,9 apps ligados ao esporte e 2,9 horas por dia em redes sociais.</td><td>Só 26% dos internautas brasileiros têm vestível (<a href="https://www.mobiletime.com.br/?p=698847">Mobile Time</a>), mas 86% usam apps ou vestíveis para alguma atividade de saúde (<a href="https://medicinasa.com.br/saude-bem-estar-habitos/">PwC via Medicina S/A</a>). O público do ZELLA é a fatia mais conectada desse mercado.</td></tr><tr><td>Necessidades e objetivos</td><td>Performance (28%), socializar (21%), competir (21%), saúde (21%) e emagrecimento (9%). Querem evoluir com dados, ter companhia para treinar e provas no calendário.</td><td>No Brasil, 56% dos usuários do Strava veem os clubes como o principal lugar para conhecer pessoas (<a href="https://www.meioemensagem.com.br/marketing/como-a-strava-esta-construindo-uma-comunidade-no-brasil">Meio &amp; Mensagem</a>).</td></tr><tr><td>Frequência do problema</td><td>A dor principal para 74% é ter os dados espalhados em vários apps, sentida em média 4,3 dias por semana (89% sentem 3 dias ou mais). Depois vêm montar ou ajustar o plano (2 dias por semana), manter a constância (2) e mostrar a evolução (2). Achar eventos aparece cerca de 2 vezes por semana.</td><td>O corredor brasileiro treina em média 3,4 vezes por semana (<a href="https://www.seudinheiro.com/2026/lifestyle/sua-primeira-maratona-como-se-preparar-para-completar-sua-primeira-prova-ainda-em-2026-edvl/">Seu Dinheiro</a>), ou seja, a dor aparece em quase todo treino.</td></tr></tbody></table>
+<p><strong>-Conclusão</strong>: O ZELLA deve começar pelos corredores de clube, o maior grupo e o que mais traz amigos, e pelos atletas de performance, que mostraram o maior interesse e aceitam pagar mais pelo Pro. Os triatletas pagam mais, mas são poucos. Os iniciantes da geração Z trazem volume, mas gastam e se interessam menos no início.</p>
+<p><em>Premissas da simulação: perfis com mais relógios e mais jovens que a média dos inscritos em provas, porque representam os primeiros usuários de um app de dados esportivos. As frequências das dores e o valor que pagariam são estimativas do modelo, não respostas reais.</em></p>
+<h3 id="personas">Personas</h3>
+<p>Quatro personas resumem os segmentos da simulação. As duas primeiras são o público de lançamento.</p>
+<p><strong>Gabriel, 33 anos</strong> — Atleta de Hyrox • Analista financeiro • Classe B • Barra da Tijuca, RJ</p>
+<ul><li><p>Treina 5 vezes por semana, entre o box e a corrida na orla.</p></li><li><p>Usa Whoop, Strava, GymRats, Instagram e o grupo do box no WhatsApp.</p></li><li><p>Gasta cerca de R$ 830 por mês com esporte e faz 3 provas por ano.</p></li><li><p>Quer baixar seu tempo no Hyrox Rio e pagaria cerca de R$ 40 por mês por um app que o ajude nisso.</p></li></ul>
+<p><strong>Problema:</strong> os dados de recuperação, os treinos e o grupo ficam em apps diferentes, e ele nunca sabe se está pronto para treinar forte.</p>
+<p><strong>Como o ZELLA ajuda:</strong> métricas do Whoop e do Strava num só painel, plano com IA que ajusta o treino à recuperação do dia e a Comunidade Hyrox Rio com ranking.</p>
+<p><strong>Juliana, 31 anos</strong> — Corredora de clube • Publicitária • Classe B • Pinheiros, SP</p>
+<ul><li><p>Corre 4 vezes por semana e treina com o clube aos sábados.</p></li><li><p>Usa Garmin, Strava, Ticket Sports e o grupo do clube no WhatsApp.</p></li><li><p>Faz 5 provas por ano e gasta cerca de R$ 980 por mês com assessoria, inscrições e tênis.</p></li><li><p>Corre para ter saúde e para estar com os amigos.</p></li></ul>
+<p><strong>Problema:</strong> treino no Strava, combinação no WhatsApp e inscrição no Ticket Sports. Descobre tarde as provas em que os amigos vão.</p>
+<p><strong>Como o ZELLA ajuda:</strong> eventos da cidade com &quot;quem vai&quot;, comunidade do clube com ranking e um perfil que guarda todas as provas e recordes dela.</p>
+<p><strong>Ricardo, 42 anos</strong> — Triatleta • Advogado • Classe A • Leblon, RJ</p>
+<ul><li><p>Treina 6 vezes por semana nas três modalidades e faz 7 provas por ano.</p></li><li><p>Usa Garmin e Strava; gasta cerca de R$ 2.000 por mês com o esporte.</p></li><li><p>Busca performance e vaga no Mundial 70.3.</p></li></ul>
+<p><strong>Problema:</strong> não tem onde mostrar o histórico de provas de forma organizada nem como se comparar com atletas do mesmo nível.</p>
+<p><strong>Como o ZELLA ajuda:</strong> currículo esportivo no perfil e, no ZELLA Pro, métricas avançadas e comparação com atletas do seu nível.</p>
+<p><strong>Lucas, 24 anos</strong> — Iniciante • Estudante universitário • Classe B • Tijuca, RJ</p>
+<ul><li><p>Faz academia e começou a correr; treina cerca de 3 vezes por semana.</p></li><li><p>Usa um relógio Amazfit, GymRats e passa 3,4 horas por dia nas redes sociais.</p></li><li><p>Quer emagrecer e ter mais disposição.</p></li></ul>
+<p><strong>Problema:</strong> perde a constância depois de algumas semanas e não sabe montar um plano.</p>
+<p><strong>Como o ZELLA ajuda:</strong> plano com IA para iniciantes, sequência de dias (streak) e comunidades onde treina junto com amigos.</p>
+<h2 id="3-análise-dos-concorrentes-competitive-analysis">3. Análise dos concorrentes (Competitive Analysis)</h2>
+<p>O ZELLA disputa a atenção do atleta com sete soluções, e nenhuma une perfil profissional, dados de treino de qualquer dispositivo, eventos locais e competição entre comunidades. Strava e GymRats são os rivais mais fortes no Brasil.</p>
+<table><thead><tr><th>Tipo</th><th>Concorrentes</th><th>O que resolvem</th></tr></thead><tbody><tr><td>Diretos</td><td>Strava, GymRats, Nike Run Club</td><td>Registrar treinos e motivar com vida social e desafios</td></tr><tr><td>Indiretos</td><td>Instagram + WhatsApp, Ticket Sports</td><td>Mostrar treinos, combinar com o grupo e se inscrever em provas</td></tr><tr><td>Novos entrantes</td><td>Zyla, Runna</td><td>Planos de corrida com IA e plataforma para clubes de corrida</td></tr></tbody></table>
+<h3 id="concorrentes-diretos">Concorrentes diretos</h3>
+<p><strong>-Strava:</strong></p>
+<p><strong>Produto:</strong> Gravação de atividades por GPS em mais de 50 esportes (inclusive musculação com séries e cargas), rede social esportiva, segmentos e desafios mensais com medalhas, clubes, métricas avançadas, criação de rotas e localização ao vivo para amigos (<a href="https://apps.apple.com/BR/app/id426826309">App Store</a>). Planos de treino com IA ficam no Runna, app que o Strava comprou.</p>
+<p><strong>Preço:</strong> Gratuito com opção de assinatura. Na App Store do Brasil, a assinatura aparece a R$ 22,90 e R$ 149,90, o pacote Strava + Runna a R$ 349,00 e o Plano Família a R$ 389,90. Aceita PIX desde fevereiro de 2026 (<a href="https://pubt.io/view/D5460620F652F37B708F8586D7CBFB8AD6CF70A9">Strava</a>).</p>
+<p><strong>Público:</strong> Mais de 250 milhões de usuários, com 70% dos novos abaixo de 30 anos (<a href="https://www.mediaweek.com.au/strava-year-in-sport-2026-brands-trend-report">Mediaweek</a>). O Brasil é o segundo maior mercado, puxado por corredores e clubes de corrida, que cresceram 8 vezes no país em um ano (<a href="https://www.meioemensagem.com.br/marketing/como-a-strava-esta-construindo-uma-comunidade-no-brasil">Meio &amp; Mensagem</a>).</p>
+<p><strong>-GymRats:</strong></p>
+<p><strong>Produto:</strong> Desafios de treino em grupo: cada pessoa faz check-in com foto ou dados do treino e ganha pontos num ranking, por dias ativos, número de treinos, distância ou sequência (<a href="https://tecnoblog.net/responde/o-que-e-gymrats-saiba-como-funciona-o-app-que-estimula-exercicios-fisicos/">Tecnoblog</a>; <a href="https://www.correiobraziliense.com.br/aqui/?p=23590">Correio Braziliense</a>). Tem feed entre amigos e só funciona dentro de um desafio (<a href="https://www.tecmundo.com.br/ciencia/404192-gymrats-o-novo-fenomeno-fitness-online.htm">TecMundo</a>).</p>
+<p><strong>Preço:</strong> Gratuito, com GymRats Pro a R$ 17,99 por mês ou R$ 144,90 por ano. O Pro libera grupos ilimitados, vários desafios ao mesmo tempo e estatísticas e recordes no perfil (<a href="https://apps.apple.com/BR/app/id1453444814">App Store</a>).</p>
+<p><strong>Público:</strong> Amigos, casais, famílias e colegas de trabalho que querem treinar com constância, sobretudo na academia. Mais de 4 milhões de cadastrados e 400 mil check-ins por dia (<a href="https://partners.gymrats.app">GymRats</a>). Lidera Saúde e Fitness no Brasil no ranking de uso da Similarweb (<a href="https://www.similarweb.com/app/google/com.hasz.gymrats.app/brazil">Similarweb</a>).</p>
+<p><strong>-Nike Run Club:</strong></p>
+<p><strong>Produto:</strong> Rastreador de corrida com cerca de 300 corridas guiadas em áudio, seis planos de treino e compartilhamento de localização ao vivo. Envia os treinos para o Strava e conecta com Apple, Garmin e Coros (<a href="https://about.nike.com/en/newsroom/releases/nike-run-club-app-new-features">Nike</a>).</p>
+<p><strong>Preço:</strong> Totalmente gratuito, sem compras no app (<a href="https://www.nike.com/gb/nrc-app">Nike</a>).</p>
+<p><strong>Público:</strong> Corredores iniciantes e intermediários em mais de 160 países. Nota 4,8 na App Store dos EUA, com cerca de 418 mil avaliações (<a href="https://chrome-stats.com/d/id387771637">Chrome-Stats</a>).</p>
+<h3 id="concorrentes-indiretos">Concorrentes indiretos</h3>
+<p><strong>-Instagram + grupos de WhatsApp:</strong></p>
+<p><strong>Produto:</strong> Instagram para fotos, stories e Reels de treino; grupos de WhatsApp para combinar treinos, avisos de clube e links de pagamento. Os clubes de corrida chegam a usar WhatsApp, links de pagamento, GymRats e Strava ao mesmo tempo (<a href="https://startups.com.br/negocios/bloqueada-pela-strava-zyla-vira-rival-com-foco-em-clubes-de-corrida/">Startups</a>).</p>
+<p><strong>Preço:</strong> Gratuito (a Meta ganha com publicidade).</p>
+<p><strong>Público:</strong> Praticamente todo atleta brasileiro, de qualquer esporte e nível. Segundo pesquisa do Strava, a maioria da geração Z pretende usar Instagram e TikTok igual ou menos em 2026 (<a href="https://www.prnewswire.com/br/comunicados-para-a-imprensa/strava-lanca-o-12-relatorio-anual-de-tendencias-do-ano-no-esporte-revelando-que-a-rolagem-do-feed-saiu-de-moda-e-o-movimento-tomou-seu-lugar-302631168.html">PR Newswire</a>).</p>
+<p><strong>-Ticket Sports:</strong></p>
+<p><strong>Produto:</strong> Site e app para encontrar provas e comprar inscrições; é a parceira exclusiva de inscrições da São Silvestre (<a href="https://maquinadoesporte.com.br/outros/quase-centenaria-sao-silvestre-muda-plataforma-de-vendas-e-fecha-com-ticket-sports">Máquina do Esporte</a>). Não tem perfil de atleta, feed nem comunidade.</p>
+<p><strong>Preço:</strong> Gratuito para usar; o atleta paga a inscrição. O ticket médio das provas fica entre R$ 130 e R$ 140 (<a href="https://mais.opovo.com.br/colunistas/ana-rute-ramires/2025/09/21/ticket-medio-de-corrida-no-brasil-e-de-rs130.html">O Povo</a>).</p>
+<p><strong>Público:</strong> Atletas amadores de provas, principalmente corrida de rua. O estudo 2025/2026 analisou 2,9 milhões de inscrições e 3.512 eventos, com maioria feminina (<a href="https://maquinadoesporte.com.br/?p=218468">Máquina do Esporte</a>).</p>
+<h3 id="novos-entrantes">Novos entrantes</h3>
+<p><strong>-Zyla (Brasil):</strong></p>
+<p><strong>Produto:</strong> App de corrida com planos de treino assistidos por IA, chat, desafios patrocinados por marcas e GPS próprio. Prepara espaços privados para clubes, com eventos e chats (<a href="https://startups.com.br/negocios/bloqueada-pela-strava-zyla-vira-rival-com-foco-em-clubes-de-corrida/">Startups</a>).</p>
+<p><strong>Preço:</strong> Assinatura própria (valor não divulgado) e acesso pelo Wellhub, onde aparece entre os apps dos planos (<a href="https://wellhub.com/pt-br/plans-pricing/">Wellhub</a>).</p>
+<p><strong>Público:</strong> Cerca de 144 mil atletas ativos, só de corrida. Quer ser a plataforma única dos clubes de corrida brasileiros e planeja ir para os EUA em 2027.</p>
+<p><strong>-Runna (do Strava):</strong></p>
+<p><strong>Produto:</strong> Planos de corrida personalizados, de 5 km à maratona, que mandam cada treino para o relógio e se ajustam conforme o atleta completa as sessões (<a href="https://the5krunner.com/runna/">the5krunner</a>). Comprado pelo Strava em abril de 2025.</p>
+<p><strong>Preço:</strong> US$ 19,99 por mês ou US$ 119,99 por ano nos EUA (<a href="https://frontofficesports.com/strava-runna-fitness-app-purchase-deal">Front Office Sports</a>). No Brasil, a App Store do Strava lista o Runna avulso a R$ 39,90 e o pacote Strava + Runna a R$ 349,00. Os planos para iniciantes passaram a ser pagos em junho de 2026 (<a href="https://the5krunner.com/2026/10/14/is-runna-free/">the5krunner</a>).</p>
+<p><strong>Público:</strong> Corredores com prova-alvo, do primeiro 5 km à maratona.</p>
+<h3 id="onde-o-zella-se-diferencia">Onde o ZELLA se diferencia</h3>
+<p>Strava e Nike Run Club são fortes em corrida; o GymRats, em constância na academia. Nenhum deles tem perfil profissional do atleta (provas, tempos, recordes), eventos da cidade com check-in ou competição entre comunidades. O ZELLA reúne isso em vários esportes e com dados de qualquer relógio.</p>
+<h2 id="4-identificação-de-problemas-pain-point-analysis">4. Identificação de problemas (Pain Point Analysis)</h2>
+<p><strong>-Maior incômodo dos consumidores no mercado</strong>: O principal incômodo dos consumidores dentro desse mercado <em>wellness</em> concentra-se na <u>crise de confiança gerada por promessas milagrosas e falta de comprovação científica</u>. Os principais pontos de incômodo são: <u>Excesso de desinformação e falta de personalização, Pressão por rotinas &quot;perfeitas&quot;, Superficialidade corporativa e &quot;greenwashing&quot; do bem-estar e por último</u>, Preços elevados sem retorno claro.</p>
+<p><strong>-Tarefas demoradas e/ou complicadas</strong>: Dentre as tarefas complicadas e demoradas estão: Filtrar desinformação e validação científica, Montar uma rotina personalizada e sustentável, Gerenciar a &quot;fadiga de monitoramento&quot;(tracking) e por último, Comparar custo-benefício real. A partir disso, traremos simplicidade a essas tarefas por meio da tecnologia e da personalização. IA&#39;s e profissionais da área irão ajudar os usuários a terem uma experiência mais completa e menos demorada e complicada.</p>
+<p><strong>-O que os aplicativos não resolvem</strong>: Os principais Apps do setor <em>wellness</em> hoje em dia são excelentes para registrar dados e lembrar tarefas, mas falham em analisar as métricas isoladamente e em adaptar ao contexto real do usuário. As lacunas principais que os Apps ainda não resolvem são: <u>Má integração inteligente entre os pilares(vários Apps coletam dados sem cruzar essas informações entre si) e além disso, A ausência/falta de acompanhamento humano híbrido sem a intervenção de um profissional especializado.</u> Tendo em vista essas lacunas, nós pretendemos trazer uma integração completa e um acompanhamento especializado e personalizado por usuário.</p>
+<p><strong>-Funcionalidades que os usuários gostariam de ter</strong>: As principais funcionalidades que os users gostariam de ter dividem-se em: <u>IA e Personalização ativa</u>(Ex: coaching em tempo real, Insights preditivos e diagnósticos...), <u>Integração de ecossistema</u>(Ex: centralização de dados-hub da saúde-, gestão conjunta de corpo e mente, Monitoramento de recuperação e estresse), <u>Conexão humana</u>(Ex: Desafios e streaks, Acesso rápido a especialistas e Comunidades e desafios sociais) e por último, <u>Transparência e privacidade</u>(Ex: Controle total sobre seus dados). Portanto, como isso é um desejo de grandes users no mercado <em>wellness</em>, nós iremos trazer um ecossistema integrado, privacidade e conexão humana.</p>
+<p><strong>-Porque abandonam aplicativos concorrentes</strong>: As pessoas abandonam os aplicativos <em>wellness</em> por diversas razões, mas os motivos mais comuns incluem: <u>Falta de personalização real, Design complicado ou excesso de tarefas, Conteúdo repetitivo e monótono, Ausência de conexão humana, Culpa e pressão por perfeições e Custos, barreiras técnicas ou receio de privacidade.</u> Nesse sentido, nosso App busca trazer uma personalização completa, design minimalista e conteúdos novos, com conexões entre diversos atletas e pessoas que praticam esportes.</p>
+<h2 id="5-pesquisa-direta-com-consumidores-customer-research">5. Pesquisa direta com consumidores (Customer Research)</h2>
+</body>
+</html>
